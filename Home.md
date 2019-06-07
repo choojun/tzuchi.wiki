@@ -20,7 +20,7 @@ The manager should works as a team with his/her full-time staffs as well as sele
 **Concern of data archiving:**
 * Suppose of creating all free cloud storage are traceable (via handset number/s and/or pre-located email/s), especially for ZZs and the appointed manager. This is to ease the recalling forgotten password and account ID.
 * Multiple free cloud storage are suggested for storing data according to required time interval, e.g. by month and/or by year. This is to distribute the congestion of storage usages and insufficient free spaces for the outputs production.
-* The manager requires to takeover the ownership of created cloud storage accounts (from ZZs by changing the password) after certain time interval (e.g. 6th month after the creation), and adopt them as part of the tzuchi's DZJ data. As such, an organized naming convention in storing inputs-outputs (by ZY1, ZY2 and ZZ) is required.
+* The manager requires to takeover the ownership of created cloud storage accounts (from ZZs by changing the password) after certain time interval (e.g. 6th month after the creation), and adopt them as part of the tzuchi's DZJ data. As such, an organized and structural naming convention in storing inputs-outputs (by ZY1, ZY2 and ZZ) is required.
 
 **Concern of implementation cost**
 * Suppose that the arrangement of storing data (inputs-outputs by ZY1, ZY2 and ZZ) are fair according to the pr-instructed time interval (e.g. free cloud storage creation by every month). There is no cost involvement in this implementation.
