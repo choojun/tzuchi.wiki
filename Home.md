@@ -1,7 +1,7 @@
 # Proposal
 
-**Objective to achieve: **
-* to move out the entire application services into the cloud platform.
+**Objective to achieve**
+* to move out the entire application services (inside building) into the cloud platform.
 * to reduce the maintenance efforts in handling hardware as well as software via the cloud platform.
 * to serve multiple parties (from various branches) with the same cloud platform.
 
