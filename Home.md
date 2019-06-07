@@ -1,11 +1,11 @@
 # Proposal
 
-**Objective to achieve**
-* to move out the entire application services (inside building) into the cloud platform.
+### Objective to achieve
+* to move out the entire application services (reside in current building) into the cloud platform.
 * to reduce the maintenance efforts in handling hardware as well as software via the cloud platform.
 * to serve multiple parties (from various branches) with the same cloud platform.
 
-# 1. Cloud storage for selected activities of DZJ
+## 1. Cloud storage for selected activities of DZJ
 Suppose that we have many volunteer groups as shown in the following figure. Each volunteer group has three types of volunteer, i.e. 
 * ZY1: this volunteer is in-charge of collecting inputs in videos, photos and description texts on a particular event.
 * ZY2: this volunteer has the role in composing the (raw) inputs (from ZY1) into required outputs, which are useful for publicity/documentary use. ZY1 and ZY2 may share the outputs-inputs in offline mode if they are originated from the same location.
@@ -26,6 +26,6 @@ The manager should works as a team with his/her full-time staffs as well as sele
 * Suppose that the arrangement of storing data (inputs-outputs by ZY1, ZY2 and ZZ) are fair according to the pr-instructed time interval (e.g. free cloud storage creation by every month). There is no cost involvement in this implementation.
  
 
-# 2. Cloud storage for selected web-based applications 
+## 2. Cloud storage for selected web-based applications 
 
 ![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)e
