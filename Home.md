@@ -1,4 +1,9 @@
-Proposal
+# Proposal
+
+**Objective to achieve: **
+* to move out the entire application services into the cloud platform.
+* to reduce the maintenance efforts in handling hardware as well as software via the cloud platform.
+* to serve multiple parties (from various branches) with the same cloud platform.
 
 # 1. Cloud storage for selected activities of DZJ
 Suppose that we have many volunteer groups as shown in the following figure. Each volunteer group has three types of volunteer, i.e. 
@@ -12,7 +17,7 @@ The appointed manager has a role to examine the produced outputs (for events) fr
 
 The manager should works as a team with his/her full-time staffs as well as selected trained volunteers for the rapid of delivering publicity/documentary outputs. 
 
-**Concern of archiving:**
+**Concern of data archiving:**
 * Suppose of creating all free cloud storage are traceable (via handset number/s and/or pre-located email/s), especially for ZZs and the appointed manager. This is to ease the recalling forgotten password and account ID.
 * Multiple free cloud storage are suggested for storing data according to required time interval, e.g. by month and/or by year. This is to distribute the congestion of storage usages and insufficient free spaces for the outputs production.
 * The manager requires to takeover the ownership of created cloud storage accounts (from ZZs by changing password) after certain time interval (e.g. every 6 months), and adopt them as part of the tzuchi's DZJ data. As such, an organized naming convention in storing inputs-outputs (by ZY1, ZY2 and ZZ) is required.
