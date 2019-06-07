@@ -23,7 +23,7 @@ The manager should works as a team with his/her full-time staffs as well as sele
 * The manager requires to takeover the ownership of created cloud storage accounts (from ZZs by changing the password) after certain time interval (e.g. 6th month after the creation), and adopt them as part of the tzuchi's DZJ data. As such, an organized and structural naming convention in storing inputs-outputs (by ZY1, ZY2 and ZZ) is required.
 
 **Concern of implementation cost**
-* Suppose that the arrangement of storing data (inputs-outputs by ZY1, ZY2 and ZZ) are fair according to the pr-instructed time interval (e.g. free cloud storage creation by every month). There is no cost involvement in this implementation.
+* Suppose that the arrangement of storing data (inputs-outputs by ZY1, ZY2 and ZZ) are fair according to the pre-instructed time interval (e.g. free cloud storage creation by every month). There is no cost involvement in this implementation.
  
 
 ## 2. Cloud storage for selected web-based applications 
