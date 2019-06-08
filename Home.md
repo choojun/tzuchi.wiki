@@ -53,7 +53,7 @@ Whereas for those online web-based application, e.g. Volunteer Management System
 * See this page for [AWS](https://aws.amazon.com/getting-started/tutorials/launch-windows-vm/)
 
 **Concern of data/site archiving:**
-* Suppose that VMs are maintained well with no hidden sabotage activities. Data and contents of site will be stayed online for 24 x 7 subjecting to no due for payment to hosting provider/s.
+* Suppose that VMs are maintained well with no hidden sabotage activities. Data and contents of site will be stayed online for 24x7 subjecting to no due payment for hosting provider/s.
 
 **Concern of implementation cost**
 * Costs incur on each creation of VM, database and related networking configuration. Check out the prices on providers' web site respectively.
