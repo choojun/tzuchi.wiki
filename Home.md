@@ -91,7 +91,8 @@ However there is a catch. This distinct design is, as with serverless computing 
 
 Note that serverless and FaaS are not necessarily the same, and it would be dangerous to force a function mindset. It is recommended that software developers experiment with serverless solutions and integrate them into their apps to the extent they are most comfortable with. For teams with a comprehensive knowledge of serverless computing, it might be OK to build a service from ground up using nothing but functions; those who are interested in but not yet very comfortable with serverless computing should, however, consider taking a hybrid approach and migrating some select compatible workload to serverless platforms first. Serverless is, after all, a flexible misnomer.
 
-**Question: Where Should I Run My Code? Serverless, Containers, VMs and More... **
+**Question: Where Should I Run My Code? Serverless, Containers, VMs and More...**
+
 Answer: Watch this [video clip](https://www.youtube.com/watch?v=XcHE5V82OxM) at YouTube
 
 Read more on articles from URLs and watch video clips as follows.
