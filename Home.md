@@ -33,7 +33,7 @@ The manager should works as a team with his/her full-time staffs as well as sele
 * Suppose that the arrangement of storing data (inputs-outputs by ZY1, ZY2 and ZZ) are fair and moderate according to the pre-instructed time interval (e.g. free cloud storage creation by every month). There is no cost involvement in this implementation.
  
 
-## 2. Cloud storage for selected web-based applications 
+## 2. Cloud storage for selected (legacy) web-based applications 
 Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQing web site and etc, to serve different segment of online visitors. We may adopt separated Virtual Machines (VMs) for these web sites. They are independent and can be managed by different parties independently for the following purposes:
 
 | Event                       | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
@@ -60,3 +60,7 @@ Whereas for those online web-based application, e.g. Volunteer Management System
 
 **Concern of implementation cost**
 * Costs incur on each creation of VM, database and related networking configuration (IP address routing, masking and etc). Check out the prices on providers' web site respectively.
+
+
+
+## 3. Cloud storage for selected (new and to develop) web-based applications 
