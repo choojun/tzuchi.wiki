@@ -90,3 +90,17 @@ Effectively transforming the backend into an API service, this signature archite
 However there is a catch. This distinct design is, as with serverless computing in general, **not perfect for all use cases**, and bears the risk of gruesome fragmentation: without careful coordination software developers may end up with a large number of functions difficult to assess, monitor, maintain, orchestrate, and keep a complete picture of, in many ways akin to a 100,000-piece jigsaw puzzle. The architecture is also fairly new; it takes some time for software developers and teams to adapt to, and they may need to overhaul their workflows to accommodate.
 
 Note that serverless and FaaS are not necessarily the same, and it would be dangerous to force a function mindset. It is recommended that software developers experiment with serverless solutions and integrate them into their apps to the extent they are most comfortable with. For teams with a comprehensive knowledge of serverless computing, it might be OK to build a service from ground up using nothing but functions; those who are interested in but not yet very comfortable with serverless computing should, however, consider taking a hybrid approach and migrating some select compatible workload to serverless platforms first. Serverless is, after all, a flexible misnomer.
+
+Read more on articles from URLs and watch video clips as follows.
+1. [Set up Serverless Store: Auth, Storage, Event Streaming, and Third-Party APIs (Firebase Authentication, Cloud Storage, Cloud Firestore, Cloud Pub/Sub and Third-Party APIs)](https://medium.com/@ratrosy/set-up-serverless-store-part-1-auth-storage-event-streaming-and-third-party-apis-c4274a408574)
+2. [Set up Serverless Store: Machine Learning, AI, Data Analytics, and Data Visualization (Cloud Vision API, Cloud AutoML, DialogFlow + Google Assistant integration, BigQuery and Data Studio)](https://medium.com/@ratrosy/set-up-serverless-store-part-2-machine-learning-api-data-analytics-and-data-visualization-c1399f92b4c8)
+3. [Set up Serverless Store: Serverless Computing, Management Tools, and Cron Jobs (App Engine, Cloud Functions, Cloud Scheduler, Stackdriver Logging, Stackdriver Monitoring, and Stackdriver Tracing)](https://medium.com/@ratrosy/set-up-serverless-store-part-3-computing-cron-jobs-and-management-tools-34d51475df70)
+4. [Serverless computing with GCP](https://cloud.google.com/serverless/)
+5. [Serverless on Google Cloud](https://www.youtube.com/watch?v=iPQUdb0kssE)
+6. [Building a Serverless Slack Chatbot with Google Cloud Functions with GCP](https://www.youtube.com/watch?v=sSCkcWBa-R4)
+7. [Docs and Code Samples: Getting started with Cloud Functions is easy](https://cloud.google.com/functions/getting-started/)
+8. [Building and Deploying Microservices with App Engine and Cloud Functions with GCP](https://www.youtube.com/watch?v=oALEthV9z_U)
+9. [Serverless computing with Azure Function](https://azure.microsoft.com/en-us/services/functions/)
+10. [Serverless computing with AWS](https://aws.amazon.com/serverless/)
+11. [Build your first Serverless Web Application in AWS](https://aws.amazon.com/serverless/build-a-web-app/)
+12. [Use a serverless, event-driven architecture to run code that scales automatically](https://developer.ibm.com/patterns/serverless-microservices-api-gateway/) with IBM Cloud platform
