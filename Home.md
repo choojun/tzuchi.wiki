@@ -10,6 +10,8 @@
 * Tzuchi branches, staffs, volunteers, public users need to online, either with PC, mobile devices and handset, for interaction with cloud-hosted solutions. 
 * Fiber-optic-based or high-bandwidth of internet subscription are recommended for tzuchi branches in handling daily operation loads.
 
+Details of implementation are listed as follows.
+
 ## 1. Cloud storage for selected activities of DZJ
 Suppose that we have many volunteer groups as shown in the following figure. Each volunteer group has three types of volunteer, i.e. 
 * ZY1: this volunteer is in-charge of collecting inputs in videos, photos and description texts on a particular event.
