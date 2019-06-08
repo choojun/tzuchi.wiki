@@ -1,7 +1,7 @@
 # Proposal on Cloud-based Data Center
 
 ### Objective to achieve
-* to move out the entire application services (reside in current building) into the cloud platform.
+* to move out the entire application services (reside in current building of branches at co-location) into the cloud platform.
 * to reduce the maintenance efforts in handling hardware as well as software via the cloud platform.
 * to centralize data collection for future data reporting-analysis (by tzuchi) and data retrieving (by volunteers)
 * to serve multiple parties (from various branches) with the same cloud platform at anywhere and anytime.
