@@ -12,6 +12,9 @@
 
 Details of implementation are listed as follows.
 
+
+
+
 ## 1. Cloud storage for selected activities of DZJ
 Suppose that we have many volunteer groups as shown in the following figure. Each volunteer group has three types of volunteer, i.e. 
 * ZY1: this volunteer is in-charge of collecting inputs in videos, photos and description texts on a particular event.
@@ -33,7 +36,10 @@ The manager should works as a team with his/her full-time staffs as well as sele
 * Suppose that the arrangement of storing data (inputs-outputs by ZY1, ZY2 and ZZ) are fair and moderate according to the pre-instructed time interval (e.g. free cloud storage creation by every month). There is no cost involvement in this implementation.
  
 
-## 2. Cloud storage for selected (legacy) web-based applications 
+
+
+
+## 2. Cloud storage for legacy web-based applications 
 Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQing web site and etc, to serve different segment of online visitors. We may adopt separated Virtual Machines (VMs) for these web sites. They are independent and can be managed by different parties independently for the following purposes:
 
 | Event                       | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
@@ -63,4 +69,24 @@ Whereas for those online web-based application, e.g. Volunteer Management System
 
 
 
-## 3. Cloud storage for selected (new and to develop) web-based applications 
+
+## 3. Serverless computing for new and to-develop web-based applications 
+(adapted from URL https://medium.com/google-cloud/serverless-on-google-cloud-platform-an-introduction-with-serverless-store-demo-41992dec085)
+
+Deploying a service used to be a tremendous commitment: to get everything up and running, developers and operators have to build a server, setup OS and network, install a variety of dependencies and prepare for years (if not longer) of upgrade and maintenance ahead. Nowadays many developers choose to use VMs provided by Google, Amazon, and other cloud service providers instead, leveraging their experience in hardware and networking for better, more secure and more reliable service deployments. Nonetheless, VMs are still servers; the fact that they are running on the cloud in a virtualized form does not eliminate heavy server management workload. Additionally, VM deployments require careful capacity planning and they are charged per-second; in other words, every idling core and unit of RAM are a waste of budget.
+
+![](https://miro.medium.com/max/700/1*2PLUjcDf3zqPCwzaVsVT2A.png)
+
+Serverless computing promises a pay-as-you-go future with (almost) no server management at all. Serverless platforms take the code from developers and perform all the deployment tasks (networking, dependencies, maintenance, etc.) automatically behind the scenes. The greatest advantage serverless computing provides is that the deployment scales itself without additional configuration; our apps will always have exactly what they need computationally (within an understandable margin of error, of course) when running.
+
+This is not saying that serverless computing is an ideal solution for every use case. Going serverless implies that we trust GCP, AWS, or other cloud service providers to manage a large portion of our computing stack for us and expect them to perform as we hope, which may not be the case in some scenarios. More importantly, the architecture of our app has a great impact on how well serverless computing keeps its no-server-management easily-scalable promise: for example, if we use a VM-based database backend solution, such as a Cloud SQL instance, with our serverless function deployment, its scalability will be heavily limited by the performance of the SQL instance, and unexpected errors may occur if we are not careful enough.
+
+The ever growing popularity of **AWS Lambda** and **Google Cloud Functions** leads many to believe that **FaaS (Function as a Service)** is a synonym for serverless computing. FaaS platforms take a function from developers, build it into an app, and deploy it in the cloud; it advocates a quite special pattern for app development, where an app is broken down into a collection of functions, grouped by a (managed) gateway, and accessed by users via static HTML files served online:
+
+![](https://miro.medium.com/max/700/1*pKKhpjQ-CVeJR8BNRWc1dg.png)
+
+Effectively transforming the backend into an API service, this signature architecture enjoys all the benefits of serverless computing (little to none server management, scalability, low cost), and enables team collaboration on a different level (UI design, for instance, is now decoupled; team members may each work on their own functions as opposed to a full app). Many developers have successfully adopted the pattern and created compelling experiences with minimal amount of effort.
+
+However there is a catch. This distinct design is, as with serverless computing in general, **not perfect for all use cases**, and bears the risk of gruesome fragmentation: without careful coordination software developers may end up with a large number of functions difficult to assess, monitor, maintain, orchestrate, and keep a complete picture of, in many ways akin to a 100,000-piece jigsaw puzzle. The architecture is also fairly new; it takes some time for software developers and teams to adapt to, and they may need to overhaul their workflows to accommodate.
+
+Note that serverless and FaaS are not necessarily the same, and it would be dangerous to force a function mindset. It is recommended that software developers experiment with serverless solutions and integrate them into their apps to the extent they are most comfortable with. For teams with a comprehensive knowledge of serverless computing, it might be OK to build a service from ground up using nothing but functions; those who are interested in but not yet very comfortable with serverless computing should, however, consider taking a hybrid approach and migrating some select compatible workload to serverless platforms first. Serverless is, after all, a flexible misnomer.
