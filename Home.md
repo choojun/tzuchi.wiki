@@ -1,9 +1,13 @@
-# Proposal
+# Proposal on Cloud-based Data Center
 
 ### Objective to achieve
 * to move out the entire application services (reside in current building) into the cloud platform.
 * to reduce the maintenance efforts in handling hardware as well as software via the cloud platform.
-* to serve multiple parties (from various branches) with the same cloud platform.
+* to serve multiple parties (from various branches) with the same cloud platform at anywhere and anytime.
+
+### Constraint in implementation
+* Tzuchi branches, staffs, volunteers, public users need to online, either with PC, mobile devices and handset, for interaction with cloud-hosted solutions. 
+* Fiber-optic-based or high-bandwidth of internet subscription are recommended for tzuchi branches in handling daily operation loads.
 
 ## 1. Cloud storage for selected activities of DZJ
 Suppose that we have many volunteer groups as shown in the following figure. Each volunteer group has three types of volunteer, i.e. 
@@ -27,7 +31,7 @@ The manager should works as a team with his/her full-time staffs as well as sele
  
 
 ## 2. Cloud storage for selected web-based applications 
-Suppose that we have many web sites to serve different segment of online visitors. We may adopt separated Virtual Machines (VMs) for these web sites. They are independent and can be managed by different parties independently for the following purposes:
+Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQing web site and etc, to serve different segment of online visitors. We may adopt separated Virtual Machines (VMs) for these web sites. They are independent and can be managed by different parties independently for the following purposes:
 
 | Event                       | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
 |-----------------------------|---------------|-------------------------------|-------------------|--------|
@@ -41,7 +45,7 @@ Suppose that we have many web sites to serve different segment of online visitor
 
 ![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)
 
-Whereas for those online web-based application, which involve data storing with databases, 
+Whereas for those online web-based application, e.g. Volunteer Management System, Welfare Management System, Donation Management system and etc, which involve data storing with databases. Suppose each web application is hosted in separated VM for avoid conflicting in system-level configuration. 
 
 **Concern of manipulating Virtual Machines (VMs)**
 * See this page for [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/create-portal-availability-zone)
