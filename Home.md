@@ -46,7 +46,7 @@ Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQin
 
 ![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)
 
-Whereas for those online web-based application, e.g. Volunteer Management System, Welfare Management System, Donation Management system and etc, which involve data storing with databases. Suppose each web application is hosted in separated VM for avoid conflicting in system-level configuration. 
+Whereas for those online web-based application, e.g. Volunteer Management System, Welfare Management System, Donation Management system and etc, which involve data storing with databases. Suppose web applications and database servers are hosted into separated VMs for avoid conflicting in system-level configuration and ease the remote backup activities. 
 
 **Concern of manipulating Virtual Machines (VMs)**
 * See this page for [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/create-portal-availability-zone)
@@ -57,4 +57,4 @@ Whereas for those online web-based application, e.g. Volunteer Management System
 * Suppose that VMs are maintained well with no hidden sabotage activities. Data and contents of site will be stayed online for 24x7 subjecting to no due payment for hosting provider/s.
 
 **Concern of implementation cost**
-* Costs incur on each creation of VM, database and related networking configuration. Check out the prices on providers' web site respectively.
+* Costs incur on each creation of VM, database and related networking configuration (IP address routing, masking and etc). Check out the prices on providers' web site respectively.
