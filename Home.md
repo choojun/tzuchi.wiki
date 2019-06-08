@@ -27,10 +27,21 @@ The manager should works as a team with his/her full-time staffs as well as sele
  
 
 ## 2. Cloud storage for selected web-based applications 
+Suppose that we have many web sites to serve different segment of online visitors. We may adopt separated Virtual Machines (VMs) for these web sites. They are independent and can be managed by different parties independently for the following purposes:
 
-![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)e
+| Event                       | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
+|-----------------------------|---------------|-------------------------------|-------------------|--------|
+| News updates                |               |                               |                   |        |
+| Product & Service promotion |               |                               |                   |        |
+| Activity acknowledgement    |               |                               |                   |        |
+| Volunteers engagement       |               |                               |                   |        |
+| Messages broadcasting       |               |                               |                   |        |
+|                             |               |                               |                   |        |
+|                             |               |                               |                   |        |
 
-**Concern of creating Virtual Machine (VM)**
-* See this page for [GCP](https://cloud.google.com/compute/docs/instances/windows/) and [step-by-step guide](GCP-Virtual-Machine-instances)
+![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)
+
+**Concern of manipulating Virtual Machines (VMs)**
 * See this page for [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/create-portal-availability-zone)
+* See this page for [GCP](https://cloud.google.com/compute/docs/instances/windows/) and [step-by-step guide](GCP-Virtual-Machine-instances)
 * See this page for [AWS](https://aws.amazon.com/getting-started/tutorials/launch-windows-vm/)
