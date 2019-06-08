@@ -12,7 +12,7 @@
 
 5. In the **Firewall** section, enable **Allow HTTP traffic**.
 
-6. Leave the remaining settings as their defaults (or change to other Operating System under option in **Boot disk**), and click **Create**. It takes a moment for the VM to be provisioned and started.
+6. Leave the remaining settings as their defaults (or change to other Operating System, e.g. Microsoft Windows Server 2019, under the option in **Boot disk**), and click **Create**. It takes a moment for the VM to be provisioned and started.
 
 ![](https://cdn.qwiklabs.com/wZ5deJiFc8KEU4%2FGSpJA43m693RgtMzCNIpxLusvS%2BA%3D)
 
