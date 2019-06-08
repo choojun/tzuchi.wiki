@@ -18,12 +18,12 @@ The appointed manager has the responsibility to examine the produced outputs (fo
 The manager should works as a team with his/her full-time staffs as well as selected trained volunteers for the rapid of delivering publicity/documentary outputs. 
 
 **Concern of data archiving:**
-* Suppose of creating all free cloud storage are traceable (via handset number/s and/or pre-located email/s), especially for ZZs and the appointed manager. This is to ease the recalling forgotten password and account ID.
+* Suppose that creating all free cloud storage are traceable (via handset number/s and/or pre-located email/s), especially for ZZs and the appointed manager. This is to ease the recalling forgotten password and account ID.
 * Multiple free cloud storage are suggested for storing data according to required time interval, e.g. by month and/or by year. This is to distribute the congestion of storage usages and insufficient free spaces for the outputs production.
 * The manager requires to takeover the ownership of created cloud storage accounts (from ZZs by changing the password) after certain time interval (e.g. 6th month after the creation), and adopt them as part of the tzuchi's DZJ data. As such, an organized and structural naming convention in storing inputs-outputs (by ZY1, ZY2 and ZZ) is required.
 
 **Concern of implementation cost**
-* Suppose that the arrangement of storing data (inputs-outputs by ZY1, ZY2 and ZZ) are fair according to the pre-instructed time interval (e.g. free cloud storage creation by every month). There is no cost involvement in this implementation.
+* Suppose that the arrangement of storing data (inputs-outputs by ZY1, ZY2 and ZZ) are fair and moderate according to the pre-instructed time interval (e.g. free cloud storage creation by every month). There is no cost involvement in this implementation.
  
 
 ## 2. Cloud storage for selected web-based applications 
@@ -41,7 +41,15 @@ Suppose that we have many web sites to serve different segment of online visitor
 
 ![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)
 
+Whereas for those online web-based application, which involve data storing with databases, 
+
 **Concern of manipulating Virtual Machines (VMs)**
 * See this page for [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/create-portal-availability-zone)
 * See this page for [GCP](https://cloud.google.com/compute/docs/instances/windows/) and [step-by-step guide](GCP-Virtual-Machine-instances)
 * See this page for [AWS](https://aws.amazon.com/getting-started/tutorials/launch-windows-vm/)
+
+**Concern of data/site archiving:**
+* Suppose that VMs are maintained well with no hidden sabotage activities. Data and contents of site will be stayed online for 24 x 7 subjecting to no due for payment to hosting provider/s.
+
+**Concern of implementation cost**
+* Costs incur on each creation of VM, database and related networking configuration. Check out the prices on providers' web site respectively.
