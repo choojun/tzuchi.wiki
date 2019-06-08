@@ -20,3 +20,4 @@
 
 ![](https://cdn.qwiklabs.com/csDciZU%2Fm0KVLBH%2FcV7lZrHQy7qAHyHKy%2BxqiWniVZY%3D)
 
+Read more on bring up **Windows Server**, **SQL Server**, deploying **Active Directory** and **IIS web server** in GCP at URL https://cloud.google.com/compute/docs/instances/windows/
