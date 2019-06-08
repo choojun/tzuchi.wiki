@@ -29,3 +29,8 @@ The manager should works as a team with his/her full-time staffs as well as sele
 ## 2. Cloud storage for selected web-based applications 
 
 ![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)e
+
+**Concern of creating Virtual Machine (VM)**
+* See this page for [GCP](https://cloud.google.com/compute/docs/instances/windows/) and [step-by-step guide](GCP-Virtual-Machine-instances)
+* See this page for [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/create-portal-availability-zone)
+* See this page for [AWS](https://aws.amazon.com/getting-started/tutorials/launch-windows-vm/)
