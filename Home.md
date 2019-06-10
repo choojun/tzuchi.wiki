@@ -27,6 +27,13 @@ The appointed manager has the responsibility to examine the produced outputs (fo
 
 The manager should works as a team with his/her full-time staffs as well as selected trained volunteers for the rapid of delivering publicity/documentary outputs. 
 
+| Volunteer Group             | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
+|-----------------------------|---------------|-------------------------------|-------------------|--------|
+| 1                           |               |                               |                   |        |
+| 2                           |               |                               |                   |        |
+| 3                           |               |                               |                   |        |
+|                             |               |                               |                   |        |
+
 **Concern of data archiving:**
 * Suppose that creating all free cloud storage are traceable (via handset number/s and/or pre-located email/s), especially for ZZs and the appointed manager. This is to ease the recalling forgotten password and account ID.
 * Multiple free cloud storage are suggested for storing data according to required time interval, e.g. by month and/or by year. This is to distribute the congestion of storage usages and insufficient free spaces for the outputs production.
@@ -55,6 +62,14 @@ Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQin
 ![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)
 
 Whereas for those online web-based application, e.g. Volunteer Management System, Welfare Management System, Donation Management system and etc, which involve data storing with databases. Suppose web applications and database servers are hosted into separated VMs for avoid conflicting in system-level configuration and ease the remote backup activities. 
+
+| Legacy application          | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
+|-----------------------------|---------------|-------------------------------|-------------------|--------|
+| Volunteer Mgnt Sys          |               |                               |                   |        |
+| Welfare Mgnt Sys            |               |                               |                   |        |
+| Donation Mgnt Sys           |               |                               |                   |        |
+|                             |               |                               |                   |        |
+|                             |               |                               |                   |        |
 
 **Concern of manipulating Virtual Machines (VMs)**
 * See this page for [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/create-portal-availability-zone)
@@ -94,6 +109,16 @@ Note that serverless and FaaS are not necessarily the same, and it would be dang
 **Question**: Where Should I Run My Code? Serverless, Containers, VMs and More...
 
 **Answer**: Watch this [video clip](https://www.youtube.com/watch?v=XcHE5V82OxM) at YouTube
+
+
+| To-Develop application      | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
+|-----------------------------|---------------|-------------------------------|-------------------|--------|
+| ABC Sys                     |               |                               |                   |        |
+| JKL Sys                     |               |                               |                   |        |
+| XYZ Sys                     |               |                               |                   |        |
+|                             |               |                               |                   |        |
+|                             |               |                               |                   |        |
+
 
 Read more on articles from URLs and watch video clips as follows.
 1. [Set up Serverless Store: Auth, Storage, Event Streaming, and Third-Party APIs (Firebase Authentication, Cloud Storage, Cloud Firestore, Cloud Pub/Sub and Third-Party APIs)](https://medium.com/@ratrosy/set-up-serverless-store-part-1-auth-storage-event-streaming-and-third-party-apis-c4274a408574)
