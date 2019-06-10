@@ -51,7 +51,7 @@ Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQin
 
 | Event                       | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
 |-----------------------------|---------------|-------------------------------|-------------------|--------|
-| News updates                |               |                               |                   |        |
+| News & SOP updates          |               |                               |                   |        |
 | Product & Service promotion |               |                               |                   |        |
 | Activity acknowledgement    |               |                               |                   |        |
 | Volunteers engagement       |               |                               |                   |        |
@@ -65,9 +65,9 @@ Whereas for those online web-based application, e.g. Volunteer Management System
 
 | Legacy application          | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
 |-----------------------------|---------------|-------------------------------|-------------------|--------|
-| Volunteer Mgnt Sys          |               |                               |                   |        |
-| Welfare Mgnt Sys            |               |                               |                   |        |
-| Donation Mgnt Sys           |               |                               |                   |        |
+| Volunteer Mgnt Sys          |               | PHP 2.7, MySQL 5.6 on GCP-Instance1 |                   |        |
+| Welfare Mgnt Sys            |               | Java 1.8, Tomcat 8, MySQL 5.6 on GCP-Instance 2  |                   |        |
+| Donation Mgnt Sys           |               | C# .Net 4.7, MSSQL Express 2016 on Azure-Instance1  |                   |        |
 |                             |               |                               |                   |        |
 |                             |               |                               |                   |        |
 
@@ -113,9 +113,9 @@ Note that serverless and FaaS are not necessarily the same, and it would be dang
 
 | To-Develop application      | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
 |-----------------------------|---------------|-------------------------------|-------------------|--------|
-| ABC Sys                     |               |                               |                   |        |
-| JKL Sys                     |               |                               |                   |        |
-| XYZ Sys                     |               |                               |                   |        |
+| ABC Sys                     |               | Google Cloud Function, Google App Engine  |                   |        |
+| JKL Sys                     |               | Google Cloud Function, Google Cloud AI  |                   |        |
+| XYZ Sys                     |               | Azure Function, Azure IoT Hub, Azure Stream Analytics  |                   |        |
 |                             |               |                               |                   |        |
 |                             |               |                               |                   |        |
 
