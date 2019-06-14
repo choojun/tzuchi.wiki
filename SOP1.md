@@ -1,4 +1,4 @@
-# Standard Operating Procedure 1
+# Standard Operating Procedure 1:
 ## Cloud storage for selected activities of DZJ 
 
 ### Section 1: 
