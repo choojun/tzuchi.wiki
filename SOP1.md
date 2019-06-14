@@ -9,9 +9,9 @@
 |   |   |
 |   |   |
 
-Handling instructions 1a:
+Handling instructions 1.1:
 
-
+Measure instructions 1.2:
 
 
 ### Section 2:
