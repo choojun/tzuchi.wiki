@@ -15,7 +15,7 @@ Details of implementation are listed as follows.
 
 
 
-## 1. Cloud storage for selected activities of DZJ [SOP](SOP1)
+## 1. Cloud storage for selected activities of DZJ - [SOP](SOP1)
 Suppose that we have many volunteer groups as shown in the following figure. Each volunteer group has three types of volunteer, i.e. 
 * ZY1: this volunteer is in-charge of collecting inputs in videos, photos and description texts on a particular event.
 * ZY2: this volunteer has the duty in composing the (raw) inputs (from ZY1) into required outputs, which are useful for publicity/documentary use. ZY1 and ZY2 may share the outputs-inputs in offline mode if they are originated from the same location.
@@ -46,7 +46,7 @@ The manager should works as a team with his/her full-time staffs as well as sele
 
 
 
-## 2. Cloud storage for legacy web-based applications [SOP](SOP2)
+## 2. Cloud storage for legacy web-based applications - [SOP](SOP2)
 Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQing web site and etc, to serve different segment of online visitors. We may adopt separated Virtual Machines (VMs) for these web sites. They are independent and can be managed by different parties independently for the following purposes:
 
 | Event                       | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
@@ -85,7 +85,7 @@ Whereas for those online web-based application, e.g. Volunteer Management System
 
 
 
-## 3. Serverless computing for New and TO-Develop online solutions (web & mobile-based application) [SOP](SOP3)
+## 3. Serverless computing for New and TO-Develop online solutions (web & mobile-based application) - [SOP](SOP3)
 (adapted from URL https://medium.com/google-cloud/serverless-on-google-cloud-platform-an-introduction-with-serverless-store-demo-41992dec085)
 
 Deploying a service used to be a tremendous commitment: to get everything up and running, developers and operators have to build a server, setup OS and network, install a variety of dependencies and prepare for years (if not longer) of upgrade and maintenance ahead. Nowadays many developers choose to use VMs provided by Google, Amazon, and other cloud service providers instead, leveraging their experience in hardware and networking for better, more secure and more reliable service deployments. Nonetheless, VMs are still servers; the fact that they are running on the cloud in a virtualized form does not eliminate heavy server management workload. Additionally, VM deployments require careful capacity planning and they are charged per-second; in other words, every idling core and unit of RAM are a waste of budget.
