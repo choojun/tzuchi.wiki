@@ -2,7 +2,7 @@
 ## Cloud storage for selected activities of DZJ 
 
 
-Abbreviation:
+### Abbreviation:
 * Actors: ZY1=ZhuYuan1, ZY2=ZhuYuan2, ZZ=ZhuZhang of the group, MGR=Manager of DZJ.
 * Cloud storage: Microsoft OneDrive, Google Drive, DropBox and etc
 
