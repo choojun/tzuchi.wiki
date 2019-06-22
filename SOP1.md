@@ -81,6 +81,12 @@
 3. Trained number of ZZs for handling expected digital outputs production.
 4. Pending items (with and without RFC) for examination in a month.
 
-
+### Checklist 
+| Volunteer Group             | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
+|-----------------------------|---------------|-------------------------------|-------------------|--------|
+| 1                           |               |                               |                   |        |
+| 2                           |               |                               |                   |        |
+| 3                           |               |                               |                   |        |
+|                             |               |                               |                   |        |
 
 ![](https://github.com/choojun/tzuchi/blob/master/webimages/dzj2.png)
