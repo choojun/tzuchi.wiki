@@ -29,7 +29,6 @@ Handling instructions 1a:
 
 Handling instructions 1a:
 
-### Section 3:
 
 ### Checklist:
 
