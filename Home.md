@@ -27,12 +27,7 @@ The appointed manager has the responsibility to examine the produced outputs (fo
 
 The manager should works as a team with his/her full-time staffs as well as selected trained volunteers for the rapid of delivering publicity/documentary outputs. 
 
-| Volunteer Group             | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
-|-----------------------------|---------------|-------------------------------|-------------------|--------|
-| 1                           |               |                               |                   |        |
-| 2                           |               |                               |                   |        |
-| 3                           |               |                               |                   |        |
-|                             |               |                               |                   |        |
+
 
 **Concerns of data archiving:**
 * Suppose that creating all free cloud storage are traceable (via handset number/s and/or pre-located email/s), especially for ZZs and the appointed manager. This is to ease the recalling forgotten password and account ID.
