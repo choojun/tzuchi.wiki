@@ -27,4 +27,16 @@ Handling instructions 1a:
 
 ### Section 3:
 
+### Checklist:
+
+| To-Develop application      | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
+|-----------------------------|---------------|-------------------------------|-------------------|--------|
+| ABC Sys                     |               | Google Cloud Function, Google App Engine  |                   |        |
+| JKL Sys                     |               | Google Cloud Function, Google Cloud AI  |                   |        |
+| XYZ Sys                     |               | Azure Function, Azure IoT Hub, Azure Stream Analytics  |                   |        |
+|                             |               |                               |                   |        |
+|                             |               |                               |                   |        |
+
+
+
 ![](https://miro.medium.com/max/700/1*2PLUjcDf3zqPCwzaVsVT2A.png)
