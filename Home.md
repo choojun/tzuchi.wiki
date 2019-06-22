@@ -23,7 +23,7 @@ Suppose that we have many volunteer groups as shown in the following figure. Eac
 
 The appointed manager has the responsibility to examine the produced outputs (for events) from ZZs, who are from various group at different locations, before publish each of them into public accessible cloud storage. The suggested examination criteria are listed as in the figure.
 
-![](https://github.com/choojun/tzuchi/blob/master/webimages/dzj.png)
+![](https://github.com/choojun/tzuchi/blob/master/webimages/dzj2.png)
 
 The manager should works as a team with his/her full-time staffs as well as selected trained volunteers for the rapid of delivering publicity/documentary outputs. 
 
