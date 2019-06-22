@@ -2,7 +2,11 @@
 ## Cloud storage for legacy web-based applications
 
 
-### Section 1: 
+### Abbreviation:
+* Actors: 
+
+
+### Section 1: Static web sites handling
 
 | Responsible Party  | Action Step  |
 |---|---|
@@ -15,7 +19,7 @@ Handling instructions 1a:
 
 
 
-### Section 2:
+### Section 2: Dynamic web-based applications handling
 
 | Responsible Party  | Action Step  |
 |---|---|
