@@ -83,4 +83,4 @@
 
 
 
-![](https://github.com/choojun/tzuchi/blob/master/webimages/dzj.png)
+![](https://github.com/choojun/tzuchi/blob/master/webimages/dzj2.png)
