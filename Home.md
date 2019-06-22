@@ -58,13 +58,7 @@ Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQin
 
 Whereas for those online web-based application, e.g. Volunteer Management System, Welfare Management System, Donation Management system and etc, which involve data storing with databases. Suppose web applications and database servers are hosted into separated VMs for avoid conflicting in system-level configuration and ease the remote backup activities. 
 
-| Legacy application          | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
-|-----------------------------|---------------|-------------------------------|-------------------|--------|
-| Volunteer Mgnt Sys          |               | PHP 2.7, MySQL 5.6 on GCP-Instance1 |                   |        |
-| Welfare Mgnt Sys            |               | Java 1.8, Tomcat 8, MySQL 5.6 on GCP-Instance 2  |                   |        |
-| Donation Mgnt Sys           |               | C# .Net 4.7, MSSQL Express 2016 on Azure-Instance1  |                   |        |
-|                             |               |                               |                   |        |
-|                             |               |                               |                   |        |
+
 
 **Concerns of manipulating Virtual Machines (VMs)**
 * See this page for [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/create-portal-availability-zone)
@@ -106,13 +100,6 @@ Note that serverless and FaaS are not necessarily the same, and it would be dang
 **Answer**: Watch this [video clip](https://www.youtube.com/watch?v=XcHE5V82OxM) at YouTube
 
 
-| To-Develop application      | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
-|-----------------------------|---------------|-------------------------------|-------------------|--------|
-| ABC Sys                     |               | Google Cloud Function, Google App Engine  |                   |        |
-| JKL Sys                     |               | Google Cloud Function, Google Cloud AI  |                   |        |
-| XYZ Sys                     |               | Azure Function, Azure IoT Hub, Azure Stream Analytics  |                   |        |
-|                             |               |                               |                   |        |
-|                             |               |                               |                   |        |
 
 
 Read more on articles from URLs and watch video clips as follows.
