@@ -42,7 +42,7 @@ The manager should works as a team with his/her full-time staffs as well as sele
 
 
 ## 2. Cloud storage for legacy web-based applications - [SOP](SOP2)
-Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQing web site and etc, to serve different segment of online visitors. We may adopt separated Virtual Machines (VMs) for these web sites. They are independent and can be managed by different parties independently for the following purposes:
+Suppose that we have many static web sites, e.g. tzuchi web site, TIMA web site, TzuQing web site and etc, to serve different segment of online visitors. We may adopt separated Virtual Machines (VMs) for these web sites. They are independent and can be managed by different parties independently for the following purposes:
 
 | Event                       | How-to do it? | Software & skill requirements | Who in-charge it? | Remark |
 |-----------------------------|---------------|-------------------------------|-------------------|--------|
@@ -56,7 +56,7 @@ Suppose that we have many web sites, e.g. tzuchi web site, TIMA web site, TzuQin
 
 ![](https://github.com/choojun/tzuchi/blob/master/webimages/webapp.png)
 
-Whereas for those online web-based application, e.g. Volunteer Management System, Welfare Management System, Donation Management system and etc, which involve data storing with databases. Suppose web applications and database servers are hosted into separated VMs for avoid conflicting in system-level configuration and ease the remote backup activities. 
+Whereas for those dynamic web-based application, e.g. Volunteer Management System, Welfare Management System, Donation Management system and etc, which involve data storing with databases. Suppose web applications and database servers are hosted into separated VMs for avoid conflicting in system-level configuration and ease the remote backup activities. 
 
 
 
