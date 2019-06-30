@@ -3,8 +3,11 @@
 
 
 ### Abbreviation:
-* Actors: ZY1=ZhuYuan1, ZY2=ZhuYuan2, ZZ=ZhuZhang of the group, MGR=Manager of DZJ.
-* Cloud storage: Microsoft OneDrive, Google Drive, DropBox and etc
+* Actors: 
+   * ZY1=ZhuYuan1
+   * ZY2=ZhuYuan2, ZZ=ZhuZhang of the group
+   * MGR=Manager of DZJ.
+* Cloud storage: [Microsoft OneDrive](https://onedrive.live.com/), [Google Drive](https://www.google.com/drive/), [DropBox](https://www.dropbox.com/), [Amazon S3](https://aws.amazon.com/s3/), [Apple iCloud](https://support.apple.com/en-is/HT201238)
 
 ### Section 1: Kick-off (on every new calender year)
 
