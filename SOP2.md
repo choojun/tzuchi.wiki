@@ -3,7 +3,8 @@
 
 
 ### Abbreviation:
-* Actors: 
+* Actors: ZY=ZhuYuan/individual/company who is appointed for design, develop and test on a particular authorized site, ZZ=ZhuZhang who is appointed for managing(monitoring/maintaining) and supervising ZYs on a particular authorized site, MGR=Manager of all web sites (for both static and dynamic)
+* Cloud-based Web Hosting (Paid-Per-Use/Free on trial): [Microsoft Azure](https://azure.microsoft.com/en-in/free/), [Google Cloud](https://cloud.google.com/pricing/list), [Amazon Web Services](https://aws.amazon.com/pricing/), [Alibaba Cloud](https://www.alibabacloud.com/pricing)
 
 
 ### Section 1: Static web sites handling
