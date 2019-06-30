@@ -15,12 +15,12 @@
 |     |   |
 
 0.1 Cloud storage and create/maintenance instructions (for MGR in handling ZZz):
-1. Blah blah blah
-2. Blah blah blah
+1. ...
+2. ...
 
 0.2 Cloud storage and create/maintenance instructions (for MGR in handling public-access-use):
-1. Blah blah blah
-2. Blah blah blah
+1. ...
+2. ...
 
 
 
@@ -41,16 +41,16 @@
 |     |   |
 
 1.1 Cloud storage and create/maintenance instructions (for ZZ):
-1. Blah blah blah
-2. Blah blah blah
+1. ...
+2. ...
 
 2.1 Raw input collection specifications and create instructions (for ZY1):
-1. Blah blah blah
-2. Blah blah blah
+1. ...
+2. ...
 
 4.1 Digital output specifications and create instructions (for ZY2):
-1. Blah blah blah
-2. Blah blah blah
+1. ...
+2. ...
 
 
 
