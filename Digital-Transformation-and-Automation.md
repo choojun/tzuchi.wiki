@@ -6,3 +6,11 @@ It allows a collaboration across different teams/parties to make use of these an
 
 ### Technical constraints (dependencies) in implementation
 * Single-sign on hosted in cloud - e.g. [Azure Active Directory](https://azure.microsoft.com/en-us/services/active-directory/)
+
+### Phases
+| Phase | Details |  Remark |
+|-------|---------|--------|
+| 1 | Task/Micro-level automation |        |
+| 2 | Service/Process automation  |        |
+| 3 | Data acquisition and requirements gathering |        |
+| 4 | Smart/Intelligent automation |        |
