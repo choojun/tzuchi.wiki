@@ -7,4 +7,6 @@ This is about what has happened. The result set throws details on _what happened
 
 4. **Prescriptive Analytics**: This goes one step further and proposes _better paths of actions to avoid less good or bad ones_. This is not easily available in mature form now but it is on the verge of getting into that bracket. It includes the use of machine learning algorithm. It's the most complex of the four and goes beyond to add further technologies to be able to prescribe solutions by thinking about the problem. 
 
+![](https://github.com/choojun/tzuchi/blob/master/webimages/types_of_analytics.png)
+
 Adapted from source: https://doi.org/10.1007/978-1-4842-3069-5
