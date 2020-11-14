@@ -12,8 +12,9 @@ AI systems are supposed to have learning capabilities at their cores. These lear
 
 * Supervised learning: It includes both _regression_ and _classification_. Supervised learning has all continuous data sets already present to come up with conclusions using these algorithms. For supervised learning, the data set has all results available as a training set already, and for classification, the AI must put each data item into one of the brackets based on the logic of its algorithms. Whereas, planning and trend analysis could be executed based on archived and operational non-archived data using a regression algorithm.
 
-* Unsupervised learning: 
-* Reinforcement learning
+* Unsupervised learning: It has no measured and/or categorized data preset as in the case of supervised learning. The common method algorithm used is clustering to churn out results. Thus, inputs are available, but based on certain parameters the data sets must be grouped.
+
+* Reinforcement learning: This is one step ahead of supervised learning. It's based on the concept of how the output should be changed as input changes. In other words, any (AI) agent interacting with any environment keeps adjusting its output in relation to the changing inputs. The agent is not an integral part of this environment and is only interacting with it. Every state of the environment must be acted upon by the agent; the actions will receive a positive or negative feedback (punishment or reward) and thus will try to take a path gradually to maximize benefits by skipping negative feedback paths. Reinforcement learning in a way mimics biological behavioral learning. 
 
 2. Sensing
 
